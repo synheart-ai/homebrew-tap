@@ -3,28 +3,28 @@
 class Synheart < Formula
   desc "Developer toolkit for building on the Synheart platform"
   homepage "https://synheart.ai"
-  version "0.44.0"
+  version "0.45.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://dist.synheart.ai/synheart-cli/v0.44.0/synheart_0.44.0_darwin_arm64.tar.gz"
-      sha256 "07218ab283edb93024ea857a9943d77233193f913010d2a11218f146e7855a76"
+      url "https://dist.synheart.ai/synheart-cli/v0.45.0/synheart_0.45.0_darwin_arm64.tar.gz"
+      sha256 "5bdf37603c2035075405fa42946a8d773bbf737dba97ec8e78324f967813e3fb"
     end
     on_intel do
-      url "https://dist.synheart.ai/synheart-cli/v0.44.0/synheart_0.44.0_darwin_amd64.tar.gz"
-      sha256 "a674b9c3e9cee4e33200130f062bec6d5b1ca98f68f057092d891f42216a33ba"
+      url "https://dist.synheart.ai/synheart-cli/v0.45.0/synheart_0.45.0_darwin_amd64.tar.gz"
+      sha256 "fa98a580f75d8f506617b6e087aef33939ff13656db2e2ec505eec198b4f0f31"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dist.synheart.ai/synheart-cli/v0.44.0/synheart_0.44.0_linux_arm64.tar.gz"
-      sha256 "41cbf6ee707b1c26318ec3c5e53e144489b24afae9303961a53061ceea6dee4c"
+      url "https://dist.synheart.ai/synheart-cli/v0.45.0/synheart_0.45.0_linux_arm64.tar.gz"
+      sha256 "48ca9410b212c74de9a2a4146050bef82e0fbf5e3b1fe8b1e05f1cfc7032be8c"
     end
     on_intel do
-      url "https://dist.synheart.ai/synheart-cli/v0.44.0/synheart_0.44.0_linux_amd64.tar.gz"
-      sha256 "4d603be8f2a7fb572b66160c21f429d715e3c34b12d929ee434db4bb6165f378"
+      url "https://dist.synheart.ai/synheart-cli/v0.45.0/synheart_0.45.0_linux_amd64.tar.gz"
+      sha256 "359685707418152ad67f09ad557593085625b3da3afe51a67f4eaa5187f72c3e"
     end
   end
 
